@@ -15,7 +15,7 @@
 * [Repository Research](https://github.com/Ardakacd) 
 ***
 
-### 📚 Templates
+### 📑 Templates
 * [Issue Template](https://github.com/Ardakacd)
 * [Personal Information Template](https://github.com/Ardakacd)
 * [Meeting Notes Template](https://github.com/Ardakacd)
