@@ -10,6 +10,11 @@
 
 ***
 
+### 💪 Contributions
+* [Arda Kabadayı](https://github.com/Ardakacd) 
+
+***
+
 ### 📚 Researches
 * [Repository Research](https://github.com/Ardakacd) 
 ***
@@ -21,5 +26,4 @@
 
 ***
 
-### 💪 Contributions
-* [Arda Kabadayı](https://github.com/Ardakacd) 
+
