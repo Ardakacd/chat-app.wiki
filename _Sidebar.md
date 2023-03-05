@@ -24,6 +24,6 @@
 * [Personal Information Template](https://github.com/Ardakacd)
 * [Meeting Notes Template](https://github.com/Ardakacd)
 
-***
+
 
 
