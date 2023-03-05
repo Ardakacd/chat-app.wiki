@@ -2,7 +2,6 @@
 ***
 
 ### 💻 Meeting Notes 
-* [Meeting Notes Template](https://github.com/Ardakacd)
 <details close>
 <summary>Meeting Notes of 352</summary>
 
@@ -19,3 +18,7 @@
 * [Issue Template](https://github.com/Ardakacd)
 * [Personal Information Template](https://github.com/Ardakacd)
 * [Meeting Notes Template](https://github.com/Ardakacd)
+
+### 💪 Contributions
+* [Arda Kabadayı](https://github.com/Ardakacd) 
+***
