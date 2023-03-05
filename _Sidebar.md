@@ -19,6 +19,7 @@
 * [Personal Information Template](https://github.com/Ardakacd)
 * [Meeting Notes Template](https://github.com/Ardakacd)
 
+***
+
 ### 💪 Contributions
 * [Arda Kabadayı](https://github.com/Ardakacd) 
-***
