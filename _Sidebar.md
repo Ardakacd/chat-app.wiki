@@ -3,7 +3,7 @@
 
 ### 💻 Meeting Notes 
 <details close>
-<summary>Meeting Notes of 352</summary>
+<summary>Cmpe 352</summary>
 
 * [Meeting One](https://github.com/Ardakacd)
 </details>
@@ -15,7 +15,7 @@
 
 ***
 
-### 📚 Researches
+### 📚 Research
 * [Repository Research](https://github.com/Ardakacd) 
 ***
 
