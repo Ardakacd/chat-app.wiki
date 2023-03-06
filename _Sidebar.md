@@ -11,7 +11,7 @@
 ***
 
 ### 📚 Research
-* [Repository Research](https://github.com/Ardakacd) 
+* [Repository Research](https://github.com/bounswe/bounswe2023group5/wiki/Repository-Research) 
 ***
 
 ### 📑 Templates
