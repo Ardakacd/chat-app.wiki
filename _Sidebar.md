@@ -5,7 +5,7 @@
 <details close>
 <summary>Cmpe 352</summary>
 
-* [Meeting One](https://github.com/Ardakacd)
+* [2023-03-05](https://github.com/Ardakacd)
 </details>
 
 ***
@@ -15,8 +15,9 @@
 ***
 
 ### 📑 Templates
-* [Personal Information Template](https://github.com/Ardakacd)
-
+* [Issue Template]()
+* [Personal Information Template]()
+* [Meeting Notes Template]()
 
 
 
