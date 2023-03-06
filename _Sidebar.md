@@ -5,7 +5,7 @@
 <details close>
 <summary>Cmpe 352</summary>
 
-* [2023-03-05](https://github.com/Ardakacd)
+* [2023-03-05]()
 </details>
 
 ***
