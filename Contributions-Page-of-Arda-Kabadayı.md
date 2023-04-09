@@ -68,16 +68,21 @@
 | Designing Use Case Diagram: Event | Design | [#59](https://github.com/bounswe/bounswe2023group5/issues/59) |
 | Designing Use Case Diagram: Authentication | Design | [#60](https://github.com/bounswe/bounswe2023group5/issues/60) |
 | Attending Meeting 6  | Discussion | [#67](https://github.com/bounswe/bounswe2023group5/issues/67) |
-
-
-
-
-
-| Designing Sequence Diagram: Event | Design | [#81](https://github.com/bounswe/bounswe2023group5/issues/81) |
-| Designing Sequence Diagram: Authentication | Design | [#82](https://github.com/bounswe/bounswe2023group5/issues/82) |
-
-
-
 </ul>
 </details>
+
+
+
+
+<details><summary>Week 7</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Designing Sequence Diagram: Event | Design | [#81](https://github.com/bounswe/bounswe2023group5/issues/81) |
+| Designing Sequence Diagram: Authentication | Design | [#82](https://github.com/bounswe/bounswe2023group5/issues/82) |
+| Creating User Scenario For Sign Up | Design | [#90](https://github.com/bounswe/bounswe2023group5/issues/90) |
+</ul>
+</details>
+
 </blockquote></details>
