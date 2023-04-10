@@ -30,7 +30,7 @@ Then, everyone in the group created their own personal page and made a [research
 After these stuffs, we determined the core features of our project and the determined the [functional and non-functional requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements) according to our studies. We did research on how the requirements are created and observed the functionalities of websites that is similar to our project idea.
 
 To help the customer comprehend our project and demonstrate how it would seem in various situations, we have prepared mockups. After that, we developed user scenarios based our mockup designs. To show which components our application consists of and how our application will work, we first have designed Use Case and Class Diagrams based on our requirements. Then to validate those diagrams we designed Sequence Diagrams.
-<h3>1.3 Forward Plan</h3>
+<h3>1.3 Future Plans</h3>
 <p>We have worked on design issues until now. From now on, we will focus more on issues related to implementation. We are going to discuss about the tools and frameworks,
 which might be useful for us for the next semester. We will decide language preferences for the project
 and make some research about the project features. For example, we want to add a feature that enables users to signing up to our application with using their Steam accounts. For this feature we will make some research about the feasibility of it and read the Steam Web Api documentation. Also we will learn how to use Figma because it will help us to concretize the designs in our minds.</p>
